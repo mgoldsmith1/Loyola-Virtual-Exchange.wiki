@@ -12,5 +12,5 @@ _Market-Exchange-Simulator is licensed under the GNU General Public License v3.0
 **Which platforms does Market-Exchange-Simulator support?**
 _Market-Exchange-Simulator is actively tested and supported on various 64 bit versions of Windows (7 and up), and macOS._
 
-**## Who made Market-Exchange-Simulator? **
+**Who made Market-Exchange-Simulator?**
 _Group6 from COMP312/412 course. The list of contributors can be found on GitHub._
