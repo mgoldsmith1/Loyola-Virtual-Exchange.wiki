@@ -7,6 +7,7 @@ cd Market-Exchange-Simulator
 ```
 
 
+### On OS X and Windows you can run the application via following:
 Step 1: Run the server:
 ```bash 
 cd osc-project-6/Exchange/jars
