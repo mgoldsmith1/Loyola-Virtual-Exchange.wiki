@@ -1,12 +1,12 @@
 
 
-## Cloning Market-Exchange-Simulator with Git
+### Cloning Market-Exchange-Simulator with Git
 ```bash
 git clone https://github.com/mgoldsmith1/Market-Exchange-Simulator.git
 cd Market-Exchange-Simulator
 ```
 
-## Using Maven
+### Using Maven
 On OS X and Windows you can install Maven with Homebrew:
 
 If you don't have homebrew. Install homebrew with the following:
