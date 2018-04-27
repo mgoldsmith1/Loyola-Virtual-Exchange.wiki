@@ -13,7 +13,7 @@ Welcome to the Loyola Virtual Exchange.
 An open source trading simulator that uses the FIX Protocol that allows users to trade Virtual Currency products on the Loyola Exchange. It will also provide the ability to test market strategies.
 
 ## How it works ## 
-![screenshot](https://user-images.githubusercontent.com/25426180/37797273-5e4d6b58-2de7-11e8-96e6-d7263c65271e.png)
+![screenshot](https://github.com/mgoldsmith1/Loyola-Virtual-Exchange/blob/master/osc-project-6/ApplicationWorkspace.png)
 
 Loyola Virtual Currency Products:
 
@@ -52,7 +52,7 @@ At this point you can close at .1025 and make a 0.05 cent loss.
 Minimum Price Fluctuation:	Outrights: .00025 USD per MRF increments ($0.01 USD).
 
 In other words: 
-A 1 lot (or 1 quantity) Loyola micro-Rambler Futures Contract = 0.01 cents up or down. 
+A 1 lot (or 1 quantity) Loyola micro-Rambler Futures Contract = 0.01 cent up or down. 
 
 For example: 
 
@@ -68,8 +68,6 @@ At this point you can close at .00975 to make a 0.01 cent gain.
 Likewise if the price goes up .0025 from .01 the quote from LRF will be .01025. 
 At this point you can close at .01025 and make a 0.01 cent loss.
 ```
-
-
 
 ### TO DO ###
 
